@@ -1,0 +1,229 @@
+* {
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+  font-family:
+    system-ui,
+    -apple-system,
+    BlinkMacSystemFont,
+    "Segoe UI",
+    Roboto,
+    Oxygen,
+    Ubuntu,
+    Cantarell,
+    "Open Sans",
+    "Helvetica Neue",
+    sans-serif;
+}
+.container {
+  width: 1280px;
+  margin-right: auto;
+  margin-left: auto;
+}
+ul {
+  list-style: none;
+}
+.nav {
+  display: flex;
+  justify-content: space-between;
+}
+.google {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ul {
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+.images {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+header {
+  margin-top: 30px;
+}
+.button {
+  padding: 8px 20px;
+  background-color: transparent;
+}
+.dis {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  margin-top: 10px;
+}
+h1 {
+  padding-bottom: 10px;
+}
+.hero {
+  background-image: url(../images/IMAGE.png);
+  background-size: cover;
+  height: 550px;
+  padding-bottom: 168px;
+  display: flex;
+  align-items: center;
+  padding-left: 100px;
+  margin-top: 30px;
+}
+.cards {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  text-align: center;
+  padding-top: 50px;
+  padding-bottom: 100px;
+}
+.text {
+  text-align: center;
+  padding-top: 60px;
+}
+.card {
+  width: 300px;
+  border-radius: 20px;
+  padding: 10px;
+  background-color: rgba(161, 161, 161, 0.145);
+}
+.blue {
+  color: rgb(91, 91, 195);
+}
+.display {
+  display: flex;
+  gap: 100px;
+  align-items: center;
+  justify-content: center;
+}
+.display p {
+  padding-top: 20px;
+}
+.display img {
+  width: 600px;
+}
+.more {
+  width: 300px;
+  text-align: center;
+  background-color: #e9e3db;
+  border-radius: 28px;
+  margin-bottom: 100px;
+}
+.font {
+  background-color: #e9e3db;
+  padding: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.589);
+}
+.font2 {
+  background-color: #d6e2db;
+  padding: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.589);
+}
+.font3 {
+  background-color: #efddcd;
+  padding: 5px;
+  border: 1px solid rgba(0, 0, 0, 0.589);
+}
+.more h2 {
+  padding-top: 5px;
+  padding-bottom: 10px;
+}
+.learn {
+  margin-top: 100px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+}
+.pix {
+  width: 500px;
+  text-align: center;
+  background-color: #d6e2db;
+  border-radius: 20px;
+}
+.pix p {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.pix h2 {
+  padding-bottom: 10px;
+}
+.pix2 {
+  width: 500px;
+  text-align: center;
+  background-color: #efddcd;
+  border-radius: 20px;
+}
+.pix2 p {
+  padding-top: 10px;
+  padding-bottom: 10px;
+}
+
+.pix2 h2 {
+  padding-bottom: 10px;
+}
+
+.pixel {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  justify-content: center;
+  margin-bottom: 100px;
+}
+.imagess {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+.imgg p {
+  padding: 20px;
+  text-align: center;
+  color: #1967d2;
+}
+.card1 {
+  width: 450px;
+  height: 500px;
+  text-align: center;
+  background-color: #f3f2f1;
+}
+.card1 button {
+  padding: 5px;
+  background-color: #f3f2f1;
+  border: 1px solid rgba(191, 142, 142, 0.556);
+}
+.card2 {
+  height: 500px;
+  width: 450px;
+  text-align: center;
+  background-color: #e7ebee;
+}
+.cards1 {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 30px;
+  margin-bottom: 100px;
+}
+.card2 button {
+  padding: 5px;
+  background-color: #e7ebee;
+  border: 1px solid rgba(191, 142, 142, 0.556);
+}
+.padding {
+  padding: 10px;
+  border: 2px solid black;
+  background-color: transparent;
+}
+.drey {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 100px;
+}
+.oyoq {
+  display: flex;
+  margin-left: 1000px;
+  gap: 120px;
+}
